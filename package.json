@@ -1,0 +1,25 @@
+{
+  "name": "ss-inshaat-website",
+  "version": "1.0.0",
+  "description": "Official website of SS İnşaat, a construction company in Azerbaijan.",
+  "main": "index.html",
+  "type": "module",
+  "scripts": {
+    "dev": "python3 -m http.server 8080",
+    "test": "echo \"No tests specified\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/grelnur/SS-inshaat-website.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/grelnur/SS-inshaat-website/issues"
+  },
+  "homepage": "https://github.com/grelnur/SS-inshaat-website#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
