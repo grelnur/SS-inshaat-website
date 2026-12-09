@@ -43,7 +43,7 @@ const L10N = {
     faqH: ['Tez-tez verilən', 'suallar.'],
     faq: [['Tikinti nə qədər vaxt aparır?', 'Müddət layihənin həcmindən və mürəkkəbliyindən asılıdır. Dəqiq iş qrafikini obyektə baxışdan sonra hazırlayır və müqaviləyə daxil edirik.'], ['Qiymət sonradan dəyişə bilərmi?', 'Razılaşdırılmış smeta müqaviləyə yazılır. Əlavə işlər yalnız sizin yazılı razılığınızla aparılır.'], ['Hazır layihəm yoxdur, nə edim?', 'Problem deyil. Memarlıq və konstruktiv layihəni də biz hazırlaya bilərik.'], ['İşin gedişini necə izləyə bilərəm?', 'Sizə mütəmadi foto və video hesabat göndəririk, istədiyiniz vaxt obyektə baxış təşkil edirik.'], ['Zəmanət verirsinizmi?', 'Bəli, görülən işlərə yazılı zəmanət veririk. Müddəti müqavilədə göstərilir.']],
     contH: ['Gəlin', 'danışaq.'], contP: 'Layihəniz haqqında yazın, mütəxəssisimiz sizinlə əlaqə saxlayacaq.',
-    contInfo: [{ l: 'Ünvan', v: '[Ofis ünvanı]' }, { l: 'Telefon', v: '[Telefon nömrəsi]' }, { l: 'E-poçt', v: '[E-poçt ünvanı]' }, { l: 'İş saatları', v: '[Həftə içi, saat]' }],
+    ciL: { phone: 'Telefon', email: 'E-poçt', hours: 'İş saatları' }, callLbl: 'Zəng edin', sending: 'Göndərilir…', sendErrT: 'Müraciəti göndərmək alınmadı. Zəhmət olmasa bizə zəng edin və ya e-poçt yazın.', mailSubject: 'Saytdan yeni müraciət',
     thanksT: 'Təşəkkür edirik!', thanksD: 'Müraciətiniz qeydə alındı. Tezliklə sizinlə əlaqə saxlayacağıq.', newReq: 'Yeni müraciət',
     fName: 'Ad, soyad', fNamePh: 'Adınız', fPhone: 'Telefon', fType: 'Layihə növü', fMsg: 'Mesaj', fMsgPh: 'Sahə, ünvan, istəkləriniz...', fSend: 'Göndər →',
     copy: '© 2026 SS İnşaat. Bütün hüquqlar qorunur.'
@@ -88,7 +88,7 @@ const L10N = {
     faqH: ['Frequently asked', 'questions.'],
     faq: [['How long does construction take?', 'It depends on the size and complexity of the project. We prepare an exact schedule after the site visit and include it in the contract.'], ['Can the price change later?', 'The agreed estimate is written into the contract. Extra work is done only with your written approval.'], ['I don’t have a design yet. What should I do?', 'No problem. We can prepare the architectural and structural design for you.'], ['How can I follow the progress?', 'We send you regular photo and video reports and arrange site visits whenever you like.'], ['Do you give a warranty?', 'Yes, we give a written warranty on our work. The period is stated in the contract.']],
     contH: ['Let’s', 'talk.'], contP: 'Tell us about your project and our specialist will get in touch.',
-    contInfo: [{ l: 'Address', v: '[Office address]' }, { l: 'Phone', v: '[Phone number]' }, { l: 'Email', v: '[Email address]' }, { l: 'Working hours', v: '[Weekdays, hours]' }],
+    ciL: { phone: 'Phone', email: 'Email', hours: 'Working hours' }, callLbl: 'Call us', sending: 'Sending…', sendErrT: 'Your request could not be sent. Please call us or send an email.', mailSubject: 'New request from the website',
     thanksT: 'Thank you!', thanksD: 'Your request has been received. We will contact you soon.', newReq: 'New request',
     fName: 'Full name', fNamePh: 'Your name', fPhone: 'Phone', fType: 'Project type', fMsg: 'Message', fMsgPh: 'Area, address, your wishes...', fSend: 'Send →',
     copy: '© 2026 SS İnşaat. All rights reserved.'
@@ -133,7 +133,7 @@ const L10N = {
     faqH: ['Частые', 'вопросы.'],
     faq: [['Сколько длится строительство?', 'Срок зависит от объёма и сложности проекта. Точный график мы составляем после осмотра объекта и включаем в договор.'], ['Может ли цена измениться позже?', 'Согласованная смета прописывается в договоре. Дополнительные работы выполняются только с вашего письменного согласия.'], ['У меня нет готового проекта. Что делать?', 'Не проблема. Архитектурный и конструктивный проект мы можем подготовить сами.'], ['Как следить за ходом работ?', 'Мы регулярно отправляем фото- и видеоотчёты и организуем осмотр объекта в любое удобное время.'], ['Даёте ли вы гарантию?', 'Да, мы даём письменную гарантию на выполненные работы. Срок указывается в договоре.']],
     contH: ['Давайте', 'обсудим.'], contP: 'Расскажите о своём проекте, и наш специалист свяжется с вами.',
-    contInfo: [{ l: 'Адрес', v: '[Адрес офиса]' }, { l: 'Телефон', v: '[Номер телефона]' }, { l: 'E-mail', v: '[Адрес e-mail]' }, { l: 'Часы работы', v: '[Будни, часы]' }],
+    ciL: { phone: 'Телефон', email: 'E-mail', hours: 'Часы работы' }, callLbl: 'Позвонить', sending: 'Отправка…', sendErrT: 'Не удалось отправить заявку. Пожалуйста, позвоните нам или напишите на e-mail.', mailSubject: 'Новая заявка с сайта',
     thanksT: 'Спасибо!', thanksD: 'Ваша заявка принята. Мы скоро свяжемся с вами.', newReq: 'Новая заявка',
     fName: 'Имя и фамилия', fNamePh: 'Ваше имя', fPhone: 'Телефон', fType: 'Тип проекта', fMsg: 'Сообщение', fMsgPh: 'Площадь, адрес, пожелания...', fSend: 'Отправить →',
     copy: '© 2026 SS İnşaat. Все права защищены.'
@@ -146,17 +146,20 @@ const THEMES = {
 class SSApp extends Component {
   constructor(p) {
     super(p);
-    this.state = { p: 0, sent: false, filter: 'all', ptype: 'house', area: 180, floors: 2, faq: 0, msg: '', lang: 'az', theme: 'light', menu: false };
+    this.state = { hdr: 68, p: 0, sent: false, filter: 'all', ptype: 'house', area: 180, floors: 2, faq: 0, msg: '', sending: false, err: false, lang: 'az', theme: 'light', menu: false };
     this.track = null; this.raf = 0;
     this.onScroll = () => {
       if (this.raf) return;
       this.raf = requestAnimationFrame(() => {
         this.raf = 0;
+        const hd = document.querySelector('header');
+        const hh = hd ? Math.round(hd.getBoundingClientRect().height) : 68;
+        if (hh !== this.state.hdr) this.setState({ hdr: hh });
         const el = this.track; if (!el) return;
         const r = el.getBoundingClientRect();
         const stage = el.firstElementChild ? el.firstElementChild.offsetHeight : 600;
         const span = Math.max(1, r.height - stage);
-        this.target = Math.min(1, Math.max(0, (68 - r.top) / span));
+        this.target = Math.min(1, Math.max(0, (hh - r.top) / span));
         this.tick();
       });
     };
@@ -223,7 +226,7 @@ class SSApp extends Component {
       menuOpen: st.menu, toggleMenu: () => this.setState({ menu: !st.menu }),
       setAz: setLang('az'), setEn: setLang('en'), setRu: setLang('ru'),
       azBg: st.lang === 'az' ? 'rgba(244,185,66,.22)' : 'transparent', enBg: st.lang === 'en' ? 'rgba(244,185,66,.22)' : 'transparent', ruBg: st.lang === 'ru' ? 'rgba(244,185,66,.22)' : 'transparent',
-      setTrack: (el) => { this.track = el; },
+      setTrack: (el) => { this.track = el; }, hdr: st.hdr,
       pct: Math.round(p * 100),
       stageNo: String(i + 1).padStart(2, '0'), stageName: t.stages[i],
       hPre: t.heads[i][0], hEm: t.heads[i][1], sub: t.heads[i][2],
@@ -268,9 +271,32 @@ class SSApp extends Component {
       usePlan: () => this.setState({ sent: false, msg: t.planMsg(t.types[st.ptype], st.area, st.floors) }),
       msg: st.msg, setMsg: (e) => this.setState({ msg: e.target.value }),
       faqs: t.faq.map((x, k) => ({ q: x[0], a: x[1], open: st.faq === k, sign: st.faq === k ? '−' : '+', bg: st.faq === k ? '#F4B942' : (st.theme === 'dark' ? '#2A3A66' : '#EEF2F8'), toggle: () => this.setState({ faq: st.faq === k ? -1 : k }) })),
+      contInfo: [
+        { l: t.ciL.phone, items: [{ v: '+994 70 655 55 54', href: 'tel:+994706555554' }, { v: '+994 51 290 90 91', href: 'tel:+994512909091' }] },
+        { l: t.ciL.email, items: [{ v: 's.hesenovssmmc@gmail.com', href: 'mailto:s.hesenovssmmc@gmail.com' }] },
+        { l: t.ciL.hours, items: [{ v: '09:00 – 18:00' }] }
+      ],
+      sendErr: st.err, sendLabel: st.sending ? t.sending : t.fSend, sendOp: st.sending ? '.6' : '1',
       sent: st.sent, notSent: !st.sent,
-      submit: (e) => { e.preventDefault(); this.setState({ sent: true }); },
-      reset: () => this.setState({ sent: false, msg: '' })
+      submit: async (e) => {
+        e.preventDefault();
+        if (st.sending) return;
+        const data = {};
+        try { new FormData(e.target).forEach((val, key) => { data[key] = val; }); } catch (x) {}
+        if (data._honey) return;
+        delete data._honey;
+        data._subject = t.mailSubject; data._template = 'table'; data._captcha = 'false';
+        this.setState({ sending: true, err: false });
+        try {
+          const res = await fetch('https://formsubmit.co/ajax/s.hesenovssmmc@gmail.com', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) });
+          const out = await res.json().catch(() => ({}));
+          if (!res.ok || String(out.success) === 'false') throw new Error('send failed');
+          this.setState({ sending: false, sent: true, msg: '' });
+        } catch (x) {
+          this.setState({ sending: false, err: true });
+        }
+      },
+      reset: () => this.setState({ sent: false, err: false, msg: '' })
     };
   }
   componentDidUpdate() { document.documentElement.lang = this.state.lang; }
@@ -308,7 +334,7 @@ ${v.isLight ? html`<svg width="20" height="20" viewBox="0 0 24 24" fill="none" s
 </header>
 
 <section id="top" ref=${v.setTrack} style="position: relative; height: 4800px; background: #0B1A4E">
-<div style="position: sticky; top: 68px; height: min(calc(100vh - 68px), 780px); min-height: 560px; overflow: hidden; background: #0B1A4E">
+<div style="position: sticky; top: ${v.hdr}px; height: min(calc(100vh - ${v.hdr}px), 780px); min-height: 560px; overflow: hidden; background: #0B1A4E">
 <div style="position: absolute; inset: 0; background: linear-gradient(#8EC3F0, #DCEBF7 55%, #FCEFD2); ${v.skyStyle}" aria-hidden="true"></div>
 <div style="position: absolute; right: 12%; top: 14%; width: 110px; height: 110px; border-radius: 50%; background: #FFE28A; box-shadow: 0 0 80px 30px rgba(255,214,110,.6); ${v.skyStyle}" aria-hidden="true"></div>
 <div style="position: absolute; inset: 0; background-image: linear-gradient(rgba(90,160,255,.13) 1px, transparent 1px), linear-gradient(90deg, rgba(90,160,255,.13) 1px, transparent 1px); background-size: 40px 40px; ${v.gridSt}" aria-hidden="true"></div>
@@ -429,7 +455,7 @@ ${v.isLight ? html`<svg width="20" height="20" viewBox="0 0 24 24" fill="none" s
 </svg>
 <div style="position: absolute; top: 20px; right: max(4vw, 16px); text-align: right; color: ${v.ink}">
 <div style="font-size: 13px; font-weight: 700; opacity: .85">${v.t.progress}</div>
-<div class="serif" style="font-size: 40px; font-weight: 800; line-height: 1; color: ${v.accent}">${v.pct}%</div>
+<div style="font-family: Inter, system-ui, sans-serif; font-size: 38px; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; color: ${v.accent}">${v.pct}%</div>
 </div>
 <div style="position: relative; max-width: 1280px; margin: 0 auto; padding: clamp(28px,6vh,72px) 20px 0; color: ${v.ink}">
 <div style="max-width: 520px">
@@ -607,7 +633,7 @@ ${q.open ? html`<p style="margin: 0 0 20px; line-height: 1.7; color: var(--mut)"
 <h2 class="serif" style="font-size: clamp(34px,4vw,52px); line-height: 1.06; margin: 0 0 16px; font-weight: 800">${v.h.contH.a} <em style="color: #F4B942">${v.h.contH.b}</em></h2>
 <p style="font-size: 17px; line-height: 1.7; color: #C9D4EE; margin: 0 0 30px">${v.t.contP}</p>
 <div style="display: grid; gap: 18px; font-size: 16px">
-${v.t.contInfo.map((ci) => html`<div><div style="font-size: 13px; font-weight: 700; color: #F4B942">${ci.l}</div>${ci.v}</div>`)}
+${v.contInfo.map((ci) => html`<div><div style="font-size: 13px; font-weight: 700; color: #F4B942; margin-bottom: 2px">${ci.l}</div>${ci.items.map((it) => html`<div><a href=${it.href} style="color: #FFFFFF; text-decoration: none; font-weight: 600; display: inline-block; padding: 3px 0">${it.v}</a></div>`)}</div>`)}
 </div>
 </div>
 <div style="flex: 1 1 480px; min-width: 0; background: #15275F; border: 1px solid #2C4185; border-radius: 20px; padding: clamp(22px,4vw,36px)">
@@ -620,11 +646,13 @@ ${v.sent ? html`
 ` : null}
 ${v.notSent ? html`
 <form onSubmit=${v.submit} style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 700; color: #C9D4EE">${v.t.fName}<input required placeholder=${v.t.fNamePh} style="padding: 13px 14px; border-radius: 10px; border: 1px solid #2C4185; background: #0E1F57; color: #fff" /></label>
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 700; color: #C9D4EE">${v.t.fPhone}<input required type="tel" placeholder="+994" style="padding: 13px 14px; border-radius: 10px; border: 1px solid #2C4185; background: #0E1F57; color: #fff" /></label>
-<label style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 700; color: #C9D4EE">${v.t.fType}<select style="padding: 13px 14px; border-radius: 10px; border: 1px solid #2C4185; background: #0E1F57; color: #fff">${v.t.typeNames.map((o) => html`<option>${o.x}</option>`)}</select></label>
-<label style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 700; color: #C9D4EE">${v.t.fMsg}<textarea rows="4" placeholder=${v.t.fMsgPh} value=${v.msg} onInput=${v.setMsg} style="padding: 13px 14px; border-radius: 10px; border: 1px solid #2C4185; background: #0E1F57; color: #fff; resize: vertical"></textarea></label>
-<button class="btn" type="submit" style="grid-column: 1 / -1; min-height: 52px; border: 0; border-radius: 999px; background: #F4B942; color: #13235B; font-weight: 800; font-size: 16px; cursor: pointer">${v.t.fSend}</button>
+<input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px" />
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 700; color: #C9D4EE">${v.t.fName}<input required name="Ad, soyad" autocomplete="name" placeholder=${v.t.fNamePh} style="padding: 13px 14px; border-radius: 10px; border: 1px solid #2C4185; background: #0E1F57; color: #fff" /></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 700; color: #C9D4EE">${v.t.fPhone}<input required type="tel" name="Telefon" autocomplete="tel" placeholder="+994" style="padding: 13px 14px; border-radius: 10px; border: 1px solid #2C4185; background: #0E1F57; color: #fff" /></label>
+<label style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 700; color: #C9D4EE">${v.t.fType}<select name="Layihə növü" style="padding: 13px 14px; border-radius: 10px; border: 1px solid #2C4185; background: #0E1F57; color: #fff">${v.t.typeNames.map((o) => html`<option>${o.x}</option>`)}</select></label>
+<label style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 700; color: #C9D4EE">${v.t.fMsg}<textarea name="Mesaj" rows="4" placeholder=${v.t.fMsgPh} value=${v.msg} onInput=${v.setMsg} style="padding: 13px 14px; border-radius: 10px; border: 1px solid #2C4185; background: #0E1F57; color: #fff; resize: vertical"></textarea></label>
+${v.sendErr ? html`<p role="alert" style="grid-column: 1 / -1; margin: 0; padding: 12px 14px; border-radius: 10px; background: rgba(232,71,106,.16); border: 1px solid #E8476A; color: #FFD5DE; line-height: 1.5">${v.t.sendErrT}</p>` : null}
+<button class="btn" type="submit" style="grid-column: 1 / -1; min-height: 52px; border: 0; border-radius: 999px; background: #F4B942; color: #13235B; font-weight: 800; font-size: 16px; cursor: pointer; opacity: ${v.sendOp}">${v.sendLabel}</button>
 </form>
 ` : null}
 </div>
@@ -640,8 +668,8 @@ ${v.notSent ? html`
 </footer>
 
 <div style="position: fixed; right: 18px; bottom: 18px; z-index: 30; display: flex; flex-direction: column; gap: 10px">
-<a class="btn" href="https://wa.me/994000000000" aria-label="WhatsApp" style="width: 56px; height: 56px; border-radius: 50%; background: #25D366; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 20px rgba(0,0,0,.25)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.6A8.5 8.5 0 1112 20.5a8.4 8.4 0 01-4.3-1.2z"></path><path d="M9 9.5c.3 2 2 3.8 4.5 4.6l1.2-1.2 1.8.8-.4 1.6c-3.6.4-7.6-3-7.6-6.8l1.5-.6.8 1.8z" fill="#fff" stroke-width="1"></path></svg></a>
-<a class="btn" href="#elaqe" aria-label=${v.t.nCont} style="width: 56px; height: 56px; border-radius: 50%; background: #F4B942; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 20px rgba(0,0,0,.25)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#13235B" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 3h4l2 5-3 2a12 12 0 006 6l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 5a2 2 0 012-2z"></path></svg></a>
+<a class="btn" href="https://wa.me/994706555554" aria-label="WhatsApp" style="width: 56px; height: 56px; border-radius: 50%; background: #25D366; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 20px rgba(0,0,0,.25)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.6A8.5 8.5 0 1112 20.5a8.4 8.4 0 01-4.3-1.2z"></path><path d="M9 9.5c.3 2 2 3.8 4.5 4.6l1.2-1.2 1.8.8-.4 1.6c-3.6.4-7.6-3-7.6-6.8l1.5-.6.8 1.8z" fill="#fff" stroke-width="1"></path></svg></a>
+<a class="btn" href="tel:+994706555554" aria-label=${v.t.callLbl} style="width: 56px; height: 56px; border-radius: 50%; background: #F4B942; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 20px rgba(0,0,0,.25)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#13235B" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 3h4l2 5-3 2a12 12 0 006 6l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 5a2 2 0 012-2z"></path></svg></a>
 </div>
 
 </div>`;
