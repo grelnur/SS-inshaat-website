@@ -1,6 +1,11 @@
 import { h, render, Component } from './preact.module.js';
 import htm from './htm.module.js';
+import { inject } from './analytics.module.js';
+
 const html = htm.bind(h);
+
+// Initialize Vercel Web Analytics
+inject();
 
 const L10N = {
   az: {
